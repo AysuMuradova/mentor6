@@ -1,0 +1,11 @@
+public class MagicBox  <T> {
+
+    T item;
+    public void  store(T item) {
+        this.item=item;
+    }
+
+    public  T retrieve(){
+        return item;
+    }
+}
